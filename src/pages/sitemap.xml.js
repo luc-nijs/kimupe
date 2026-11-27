@@ -3,7 +3,7 @@
 const excluded = new Set(['404']);
 
 export function GET({ site }) {
-  const slugs = Object.keys(import.meta.glob('./*.astro'))
+  const slugs = Object.keys(import.meta.glob('./**/*.astro'))
     .map((path) => path.slice(2, -'.astro'.length))
     .filter((slug) => !excluded.has(slug))
     .sort();

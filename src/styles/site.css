@@ -40,6 +40,9 @@ header.top { padding: 16px 16px 0; text-align: center; }
 .gap { margin-top: 22px; }
 .loose { line-height: 1.7; }
 .page ul.bullets { margin: 0; padding-left: 28px; }
+.page ol.steps { margin: 0; padding-left: 28px; }
+.page ol.steps ::marker { color: var(--orange); }
+.page ol.steps ol { margin: 0; padding-left: 24px; }
 
 /* Home */
 .quotes { padding-top: 28px; text-align: center; }
@@ -124,6 +127,14 @@ html:has(.lb[open]) { overflow: hidden; }
 .form textarea { height: 100px; resize: vertical; }
 .form button { grid-column: 1 / -1; justify-self: center; padding: 2px 8px; background: var(--slate); border: 0; color: var(--orange); font: 400 14px var(--body); cursor: pointer; }
 .form-note { grid-column: 1 / -1; color: var(--blue); font-size: 14px; text-align: center; }
+
+/* Studies: one box per study */
+.studies { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
+.study { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; min-height: 140px; padding: 18px 20px; background: var(--slate); border-top: 3px solid var(--blue); text-decoration: none; transition: border-color .15s; }
+.study-title { font: 400 18px/1.3 var(--head); color: var(--orange); }
+.study-more { font-size: 14px; color: var(--blue); }
+.study:hover, .study:focus-visible { border-top-color: var(--orange); }
+.study:hover .study-more, .study:focus-visible .study-more { color: var(--orange); }
 
 /* Footer */
 footer { margin-top: 32px; padding: 14px 16px; text-align: center; }

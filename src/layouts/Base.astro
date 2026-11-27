@@ -24,7 +24,7 @@ const siteData = {
   },
 };
 
-const isOn = (item) => item.href === path || (item.children ?? []).some((c) => c.href === path);
+const isOn = (item) => item.href === path || (item.href !== '/' && path.startsWith(item.href + '/')) || (item.children ?? []).some((c) => c.href === path);
 ---
 <!doctype html>
 <html lang="en">

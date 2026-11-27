@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { studies } from '../data/studies.js';
+---
+<Base title={"Studies | KiMuPe"} description={"The studies Luc Nijs is conducting on the Kinemusical Approach (KiMuPe)."} path="/studies">
+  <div class="page">
+    <h1 class="title">Studies</h1>
+    <div class="studies">
+      {studies.map((s) => (
+        <a class="study" href={s.href}>
+          <span class="study-title">{s.title}</span>
+          <span class="study-more">Read more <span aria-hidden="true">➛</span></span>
+        </a>
+      ))}
+    </div>
+  </div>
+</Base>

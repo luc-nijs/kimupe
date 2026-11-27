@@ -9,6 +9,7 @@ export const nav = [
       { label: 'Framework', href: '/framework' },
     ],
   },
+  { label: 'Studies', href: '/studies' },
   { label: 'Publications', href: '/publications' },
   { label: 'Dissemination', href: '/dissemination' },
   {
